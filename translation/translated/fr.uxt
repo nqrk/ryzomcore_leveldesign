@@ -28210,6 +28210,18 @@ uigcConnectionTypeNote	[Indique au serveur le débit de votre connexion, afin qu
 // INDEX 6717
 uigcConnectionRestartNote	[Les modifications prennent effet après le redémarrage du client.]
 
+// HASH_VALUE 62383460ECBA2ACC
+// INDEX 6718
+uigcOtherCharacters	[Autres personnages]
+
+// HASH_VALUE AA47EC6A574ABC7C
+// INDEX 6719
+uigcAdaptiveMoveDelay	[Retard réduit]
+
+// HASH_VALUE F7B10C5F93F390CE
+// INDEX 6720
+uigcAdaptiveMoveDelayNote	[Les autres personnages et les créatures sont affichés avec le plus petit retard que permet votre connexion. À désactiver si leurs mouvements sont irréguliers. Prend effet immédiatement.]
+
 // HASH_VALUE EBC9A492E3D87C97
 // INDEX 6718
 uiR2EDes	[Espagnol]

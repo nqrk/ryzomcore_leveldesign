@@ -28226,6 +28226,18 @@ uigcConnectionTypeNote	[Tells the server how fast your connection is, so that la
 // INDEX 6717
 uigcConnectionRestartNote	[Changes take effect after the client is restarted.]
 
+// HASH_VALUE 62383460ECBA2ACC
+// INDEX 6718
+uigcOtherCharacters	[Other characters]
+
+// HASH_VALUE AA47EC6A574ABC7C
+// INDEX 6719
+uigcAdaptiveMoveDelay	[Shorter Delay]
+
+// HASH_VALUE F7B10C5F93F390CE
+// INDEX 6720
+uigcAdaptiveMoveDelayNote	[The other characters and the creatures are shown with the shortest delay your connection allows. Turn it off if they move unevenly. Takes effect immediately.]
+
 // HASH_VALUE EBC9A492E3D87C97
 // INDEX 6718
 uiR2EDes	[Spanish]

@@ -13846,6 +13846,12 @@ uigcConnectionTypeNote	[Tells the server how fast your connection is, so that la
 
 uigcConnectionRestartNote	[Changes take effect after the client is restarted.]
 
+uigcOtherCharacters	[Other characters]
+
+uigcAdaptiveMoveDelay	[Shorter Delay]
+
+uigcAdaptiveMoveDelayNote	[The other characters and the creatures are shown with the shortest delay your connection allows. Turn it off if they move unevenly. Takes effect immediately.]
+
 uiR2EDes	[Spanish]
 
 uiR2EDru	[Russian]

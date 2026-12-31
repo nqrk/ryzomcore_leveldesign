@@ -28220,6 +28220,18 @@ uigcConnectionTypeNote	[Сообщает серверу скорость ваш�
 // INDEX 6717
 uigcConnectionRestartNote	[Изменения вступят в силу после перезапуска клиента.]
 
+// HASH_VALUE 62383460ECBA2ACC
+// INDEX 6718
+uigcOtherCharacters	[Другие персонажи]
+
+// HASH_VALUE AA47EC6A574ABC7C
+// INDEX 6719
+uigcAdaptiveMoveDelay	[Меньшая задержка]
+
+// HASH_VALUE F7B10C5F93F390CE
+// INDEX 6720
+uigcAdaptiveMoveDelayNote	[Другие персонажи и существа показываются с наименьшей задержкой, которую позволяет ваше соединение. Отключите, если они двигаются неровно. Действует сразу.]
+
 // HASH_VALUE EBC9A492E3D87C97
 // INDEX 6718
 uiR2EDes	[Испанский]

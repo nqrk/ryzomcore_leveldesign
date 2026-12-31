@@ -26875,6 +26875,18 @@ uigcConnectionTypeNote	[接続の速度をサーバーに伝え、大きなデ�
 // INDEX 6717
 uigcConnectionRestartNote	[変更はクライアントの再起動後に反映されます。]
 
+// HASH_VALUE 62383460ECBA2ACC
+// INDEX 6718
+uigcOtherCharacters	[他のキャラクター]
+
+// HASH_VALUE AA47EC6A574ABC7C
+// INDEX 6719
+uigcAdaptiveMoveDelay	[遅延を短くする]
+
+// HASH_VALUE F7B10C5F93F390CE
+// INDEX 6720
+uigcAdaptiveMoveDelayNote	[他のキャラクターとクリーチャーを、接続が許す最短の遅延で表示します。動きが不安定なときはオフにしてください。すぐに反映されます。]
+
 // HASH_VALUE EBC9A492E3D87C97
 // INDEX 6718
 uiR2EDes	[スペイン語]
